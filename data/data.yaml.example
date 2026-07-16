@@ -1,0 +1,16 @@
+# Contoh data.yaml — file ASLI akan otomatis ter-download bersama dataset dari Roboflow.
+# Simpan file ini hanya sebagai referensi struktur.
+
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['anorganik', 'organik']
+
+roboflow:
+  workspace: siscer-project
+  project: sampah-organik-dan-anorganik
+  version: 4
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/siscer-project/sampah-organik-dan-anorganik/dataset/4
