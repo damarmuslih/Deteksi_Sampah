@@ -1,10 +1,3 @@
-"""
-utils.py
---------
-Fungsi bantu: pencatatan log hasil deteksi & sortir sampah ke CSV,
-dan pewarnaan kotak deteksi berdasarkan kategori sampah.
-"""
-
 import csv
 import os
 from datetime import datetime

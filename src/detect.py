@@ -1,27 +1,3 @@
-"""
-detect.py
----------
-Script deteksi TERPADU untuk sampah organik/anorganik. Mendukung:
-  - Satu gambar
-  - Banyak gambar sekaligus (dipisah spasi atau folder)
-  - Satu/banyak video
-  - CAMPURAN gambar dan video dalam satu perintah
-
-Contoh penggunaan:
-
-  # Satu gambar
-  python src/detect.py --weights runs/detect/waste_sorting/weights/best.pt --source test1.jpeg
-
-  # Banyak gambar sekaligus (pisahkan dengan spasi)
-  python src/detect.py --weights runs/detect/waste_sorting/weights/best.pt --source test1.jpeg test2.jpeg test3.jpeg
-
-  # Semua gambar/video dalam satu folder
-  python src/detect.py --weights runs/detect/waste_sorting/weights/best.pt --source foto_sampah/
-
-  # Campur gambar dan video sekaligus
-  python src/detect.py --weights runs/detect/waste_sorting/weights/best.pt --source test1.jpeg rekaman.mp4 test2.jpeg
-"""
-
 import argparse
 import os
 

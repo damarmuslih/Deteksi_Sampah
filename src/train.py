@@ -1,15 +1,3 @@
-"""
-train.py
---------
-Melatih model YOLO untuk deteksi & sortir sampah organik/anorganik.
-
-Karena dataset ini kecil (~497 gambar), training jauh lebih cepat
-dibanding dataset besar (bisa selesai dalam 10-20 menit di GPU Colab).
-
-Contoh penggunaan:
-    python src/train.py --data data/Sampah-Organik-dan-Anorganik-4/data.yaml --epochs 30
-"""
-
 import argparse
 from ultralytics import YOLO
 

@@ -1,18 +1,3 @@
-"""
-download_dataset.py
---------------------
-Mengunduh dataset "Sampah Organik dan Anorganik" dari Roboflow Universe
-dalam format YOLO, lalu menyimpannya ke folder data/.
-
-Sebelum menjalankan:
-1. Buat akun gratis di https://roboflow.com
-2. Ambil API key dari: Settings -> API Keys
-3. Jalankan:  python src/download_dataset.py --api-key YOUR_API_KEY
-
-Dataset sumber (publik, CC BY 4.0), hanya ~497 gambar (ringan & cepat dilatih):
-https://universe.roboflow.com/siscer-project/sampah-organik-dan-anorganik/dataset/4
-"""
-
 import argparse
 from roboflow import Roboflow
 

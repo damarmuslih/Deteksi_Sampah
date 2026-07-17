@@ -1,14 +1,3 @@
-"""
-app.py
-------
-Tampilan Web untuk Sistem Deteksi & Sortir Sampah Organik-Anorganik (YOLO).
-Dibuat menggunakan Streamlit — user bisa upload gambar/video langsung
-lewat browser dan melihat hasil deteksi secara visual.
-
-Cara menjalankan:
-    streamlit run src/app.py
-"""
-
 import os
 import sys
 import tempfile
